@@ -1,2 +1,2 @@
 Welcome to the VisualRecognitionApi wiki!
-Please provide a link to the Google Group.
+[Google Group](https://groups.google.com/forum/#!forum/visrec-jsr) 

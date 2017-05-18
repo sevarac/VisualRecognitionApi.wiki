@@ -1,3 +1,4 @@
 Welcome to the VisualRecognitionApi wiki!
 
-[Google Group](https://groups.google.com/forum/#!forum/visrec-jsr) 
+Our mailing list moved to 
+[Discussion Group](https://groups.io/g/visrec/) 

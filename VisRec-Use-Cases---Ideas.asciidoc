@@ -1,0 +1,14 @@
+A list of target use cases for VisRec JSR #381, which will help us tweak the API so it helps real-world developers.
+
+Amazon Ideas (Buddha)
+Identify Logos on packages
+Identify apparels (type of product categorization)
+Classification of similar products by looking at their packaging
+Identify whether a product part is on packaging or not
+
+Comcast Ideas (Melissa)
+   1. QA digital assets (defect detection) - Comcast
+   2. automatically generated filenames from image content - video tagging
+
+
+IBM Ideas (Sandy) - TBD
